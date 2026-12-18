@@ -36,7 +36,6 @@ Una página web en un único archivo HTML que funciona en cualquier navegador. L
 
 **Seguimiento:** el avance se guarda en el navegador. El botón «Copiar mi resultado» genera un resumen por tandas (ecuaciones resueltas, fallos y ayudas) para enviarlo al profesor.
 
-Contenidos basados en *Matemáticas 4.º ESO B*, Anaya (Operación Mundo), unidades 2 (factorización de polinomios) y 3 (ecuaciones factorizadas).
 
 ---
 
