@@ -55,4 +55,6 @@ Abre https://cmramosg01.github.io/ecuaciones_ruffini/
 
 ## Licencia
 
-Recurso educativo de uso libre para fines docentes no comerciales.
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es) · Cristina Ramos García · [cienciasymates.com](https://cienciasymates.com)
+
+Incluye KaTeX (licencia MIT) y las fuentes Inter, Plus Jakarta Sans y Exo 2 (SIL Open Font License 1.1).
